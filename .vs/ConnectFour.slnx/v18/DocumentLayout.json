@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pedro\\source\\repos\\ConnectFour\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{486B94AB-A6CB-477F-8830-809062E02453}|ConnectFour\\ConnectFour.csproj|c:\\users\\pedro\\source\\repos\\connectfour\\connectfour\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{486B94AB-A6CB-477F-8830-809062E02453}|ConnectFour\\ConnectFour.csproj|solutionrelative:connectfour\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{486B94AB-A6CB-477F-8830-809062E02453}|ConnectFour\\ConnectFour.csproj|c:\\users\\pedro\\source\\repos\\connectfour\\connectfour\\components\\board.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{486B94AB-A6CB-477F-8830-809062E02453}|ConnectFour\\ConnectFour.csproj|solutionrelative:connectfour\\components\\board.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\ConnectFour\\ConnectFour\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "ConnectFour\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\pedro\\source\\repos\\ConnectFour\\ConnectFour\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "ConnectFour\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T10:14:52.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Board.razor",
+              "DocumentMoniker": "C:\\Users\\pedro\\source\\repos\\ConnectFour\\ConnectFour\\Components\\Board.razor",
+              "RelativeDocumentMoniker": "ConnectFour\\Components\\Board.razor",
+              "ToolTip": "C:\\Users\\pedro\\source\\repos\\ConnectFour\\ConnectFour\\Components\\Board.razor",
+              "RelativeToolTip": "ConnectFour\\Components\\Board.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T10:14:36.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
